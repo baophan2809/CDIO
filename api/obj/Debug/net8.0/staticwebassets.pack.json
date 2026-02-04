@@ -1,0 +1,449 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\BanhMiThitNuong.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\BanhMiThitNuong.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\BanhPlan.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\BanhPlan.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\BanhXeo.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\BanhXeo.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\BunBoHue.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\BunBoHue.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\BunCha.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\BunCha.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CaHuKhoThom.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CaHuKhoThom.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CaLocKhoTo.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CaLocKhoTo.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CaTimNuongMoHanh.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CaTimNuongMoHanh.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CaiThaoXaoNam.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CaiThaoXaoNam.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CanhBauThitBam.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CanhBauThitBam.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CanhBiDao.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CanhBiDao.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CanhBiDoNauTom.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CanhBiDoNauTom.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CanhCai.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CanhCai.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CanhChuaCaLoc.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CanhChuaCaLoc.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CanhRauDen.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CanhRauDen.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\CanhRauMuongNauHen.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\CanhRauMuongNauHen.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\ChaTrungHap.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\ChaTrungHap.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\ComTamSuonBiCha.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\ComTamSuonBiCha.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\ComTrang.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\ComTrang.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\GaKhoGung.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\GaKhoGung.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\GoiCuon.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\GoiCuon.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\MiQuang.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\MiQuang.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\MucNhoiThit.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\MucNhoiThit.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\MucXaoSaTe.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\MucXaoSaTe.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\PhoBo.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\PhoBo.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\RauLuocChamNuocMam.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\RauLuocChamNuocMam.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\RauMuongXaoToi.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\RauMuongXaoToi.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\SuaChua.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\SuaChua.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\SuonXaoChuaNgot.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\SuonXaoChuaNgot.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\ThitBoXao.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\ThitBoXao.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\ThitKhoTau.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\ThitKhoTau.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\TomRim.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\TomRim.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\TraiCay.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\TraiCay.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\TrungChienHanhLa.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\TrungChienHanhLa.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\TrungSotThitBam.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\TrungSotThitBam.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\monan\\XoiGa.jpg",
+      "PackagePath": "staticwebassets\\images\\monan\\XoiGa.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\BanhMi.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\BanhMi.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\BanhPho.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\BanhPho.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Bau.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Bau.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\BiDao.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\BiDao.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\BiDo.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\BiDo.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\BiLon.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\BiLon.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\BotMi.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\BotMi.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\BunTuoi.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\BunTuoi.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CaChua.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CaChua.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CaHoi.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CaHoi.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CaHu.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CaHu.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CaLoc.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CaLoc.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CaPheDen.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CaPheDen.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CaRot.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CaRot.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CaThu.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CaThu.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CaiXanh.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CaiXanh.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Cam.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Cam.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\ChaTrungHap.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\ChaTrungHap.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\ChuoiTieu.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\ChuoiTieu.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CuSan.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CuSan.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\CuaDong.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\CuaDong.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\DauDen.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\DauDen.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\DauHatDieu.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\DauHatDieu.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\DauNanh.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\DauNanh.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\DauOliu.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\DauOliu.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\DauPhong.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\DauPhong.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\DauXanh.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\DauXanh.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Duong.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Duong.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\GaoLut.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\GaoLut.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\GaoNepCai.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\GaoNepCai.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\GaoTeGia.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\GaoTeGia.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Giam.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Giam.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Gung.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Gung.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\HanhLaNgoGai.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\HanhLaNgoGai.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\HanhTay.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\HanhTay.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\HatSen.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\HatSen.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Hen.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Hen.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\KhoaiTay.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\KhoaiTay.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\MamRuoc.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\MamRuoc.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\MeDen.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\MeDen.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\MienDong.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\MienDong.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\MoLon.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\MoLon.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Muc.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Muc.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Muoi.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Muoi.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\NuocMam.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\NuocMam.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\PhoMaiMozzarella.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\PhoMaiMozzarella.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\QuaDuDu.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\QuaDuDu.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\QuaMit.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\QuaMit.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\QuaNho.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\QuaNho.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\RauDen.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\RauDen.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\RauMuong.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\RauMuong.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\SoiMy.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\SoiMy.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\SuaTuoiKhongDuong.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\SuaTuoiKhongDuong.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\SuonHeo.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\SuonHeo.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\ThitBaChi.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\ThitBaChi.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\ThitBo.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\ThitBo.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\ThitGaCongNghiep.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\ThitGaCongNghiep.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\ThitGaTa.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\ThitGaTa.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\ThitHeo.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\ThitHeo.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\ThitVit.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\ThitVit.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Thom.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Thom.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Tieu.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Tieu.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Toi.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Toi.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\TomBien.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\TomBien.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\TraXanh.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\TraXanh.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\TrungGa.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\TrungGa.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\TrungVit.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\TrungVit.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\TuongOt.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\TuongOt.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\Xoai.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\Xoai.jpg"
+    },
+    {
+      "Id": "F:\\kì 2\\cdio\\Version\\cuoi\\CDIO1\\api\\wwwroot\\images\\nguyenlieu\\XuongBo.jpg",
+      "PackagePath": "staticwebassets\\images\\nguyenlieu\\XuongBo.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.api.props",
+      "PackagePath": "build\\api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.api.props",
+      "PackagePath": "buildMultiTargeting\\api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.api.props",
+      "PackagePath": "buildTransitive\\api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
